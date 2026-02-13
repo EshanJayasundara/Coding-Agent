@@ -1,10 +1,6 @@
 # Simple Coding Agent
 
-![Architecture Diagram](../diagram.png "Architecture")
-
-```
-
-```
+![Architecture Diagram](diagram.png "Architecture")
 
 This diagram illustrates the **architecture of your AI coding agent**. It shows a cyclical flow centered around the **Agent** (your `main.py` script), which orchestrates the interaction between the **LLM** (Gemini), the **Tools** (filesystem operations), and the **Memory** (context window).
 
